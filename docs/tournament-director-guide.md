@@ -1,11 +1,13 @@
 ---
-title: "Tournament Director Guide"
+title: "Tournament Director Guide — 2026"
 description: "Concise operational guide for Tournament Directors — registration, team management, day-of cash handling, and treasurer handoff."
 created: 2025-02-20
 updated: 2026-12-29
 ---
 
-# Tournament Director Guide
+# Tournament Director Guide — 2026
+
+**For the 2026 season. Last updated December 29, 2026.**
 
 This guide covers what you need to know to run a tournament using the app. When in doubt, ask for help.
 
