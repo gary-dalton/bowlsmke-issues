@@ -57,7 +57,7 @@ These describe the event and appear in the Template Summary. They do not make th
 
 ### Ladder Templates
 
-Ladder templates have their own settings (challenge range, response windows, inactivity rules, vacation holds, notifications). For how these work for players, see the [2026 Ladder Challenge handout](https://werkspc.com/groups/lawn-bowls/ladder-challenge/). If you change a ladder setting, check that the handout still matches.
+Ladder templates have their own settings (challenge range, response windows, inactivity rules, vacation holds, notifications). The Ladder Challenge Handout explains how these work for players; the 2027 version will be published here before the season. If you change a ladder setting, check that the handout still matches.
 
 ---
 
