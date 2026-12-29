@@ -57,7 +57,7 @@ These describe the event and appear in the Template Summary. They do not make th
 
 ### Ladder Templates
 
-Ladder templates have their own settings (challenge range, response windows, inactivity rules, vacation holds, notifications). The Ladder Challenge Handout explains how these work for players; the 2027 version will be published here before the season. If you change a ladder setting, check that the handout still matches.
+Ladder templates have their own settings (challenge range, response windows, inactivity rules, vacation holds, notifications). The [Ladder Challenge Handout](ladder-challenge-handout.md) explains how these work for players. If you change a ladder setting, check that the handout still matches.
 
 ---
 
